@@ -10,4 +10,4 @@ jobs:
     name: DCO
     permissions:
       contents: read
-    uses: openbunny/.github/.github/workflows/reusable-dco.yml@2050692900f7dcd883e416ebee37a1b97b119203 # v0.3.0
+    uses: openbunny/.github/.github/workflows/reusable-dco.yml@3c9b0fe1e1ca315f622e3083f8019a6b15f0617a # v0.4.0

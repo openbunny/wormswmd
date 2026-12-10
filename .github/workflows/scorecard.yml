@@ -11,6 +11,6 @@ jobs:
     permissions:
       contents: read
       id-token: write # mints the OIDC token the scorecard action signs results with
-    uses: openbunny/.github/.github/workflows/reusable-scorecard.yml@2050692900f7dcd883e416ebee37a1b97b119203 # v0.3.0
+    uses: openbunny/.github/.github/workflows/reusable-scorecard.yml@3c9b0fe1e1ca315f622e3083f8019a6b15f0617a # v0.4.0
     with:
       publish: false # publishing requires a public repository
